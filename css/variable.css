@@ -1,0 +1,26 @@
+:root {
+    /* Färg */
+    --primary: #33A67C;
+    --secondary: #F7D932;
+    --tertiary: #1a866b;
+    --correct: #05F26C;
+    --fel: #EF3D5F;
+    --svart: #000000;
+    --vit: #fff;
+    --bg: #BBF2D8;
+    --bg2: #004331;
+
+    /* padding */
+    --xs: 0.5rem;
+    --sm: 0.75rem;
+    --md: 1rem;
+    --lg: 1.5rem;
+    --xl: 2rem;
+    --xxl: 2.5rem;
+    --xxxl: 3rem;
+    --xxxxl: 6rem;
+
+    /* font */
+    font-size: 14.56px;
+    --typography: 'Montserrat', sans-serif;
+}
