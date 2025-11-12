@@ -9,4 +9,96 @@
 
 body {
     font-family: var(--typography), serif;
+    background-color: var(--bg2);
+}
+button{
+    font-size: 1rem;
+    font-weight: 600;
+    width: 280px;
+    height: 60px;
+    border: 2px solid var(--vit);
+    border-radius: 12px;
+    cursor: pointer;
+    padding: var(--sm);
+}
+
+.default{
+    background-color: var(--btn-default);
+    color: var(--vit);
+}
+.default:hover{
+    background-color: var(--bg);
+    color: var(--btn-default);
+}
+.quiz-button-default{
+    text-align: left;
+    background-color: var(--bg);
+    color: var(--btn-default);
+}
+.quiz-button-default:hover{
+    background-color: var(--btn-default);
+    color: var(--vit);
+}
+.quiz-button-correct{
+    text-align: left;
+    background-color: var(--correct);
+    color: var(--svart);
+}
+.animation{
+ image: url('/assets/images/img/firework.gif');
+}
+.quiz-button-fel{
+    text-align: left;
+    background-color: var(--fel);
+    color: var(--vit);
+}
+
+.button-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--xs);
+}
+
+.fraga{
+    display: inline-block;
+    width: 12%;
+    height: 32px !important;
+    border-radius: 8px;
+    background-color: var(--vit);
+    text-align: center;
+    align-content: center;
+    color: var(--svart);
+}
+
+.namn{
+    width: 75%;
+}
+.ikon{
+    display: flex;
+}
+.icon img[src$=".svg"] {
+    width: var(--xl);
+    height: var(--xl);
+}
+.aktiv{
+ display: block;
+}
+.overlay {
+    position: fixed;
+    align-items: center;
+    justify-content: center;
+    z-index: 9998;
+    margin-left: -130px;
+    margin-top: -50px;
+    /*width: 400px;*/
+    /*height: 400px;*/
+}
+.container{
+    display: flex;
+    align-content: center;
+    align-items: center;
+    gap: 1rem;
+    justify-content: center;
+    height: 100vh;
 }

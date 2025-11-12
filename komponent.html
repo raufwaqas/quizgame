@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="shortcut icon" href="/assets/images/img/ikon.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.8.5/dist/dotlottie-wc.js" type="module"></script>
+    <title>FED25M Clasmates || Fämlingar challange</title>
+</head>
+<body>
+<main class="container">
+
+<!--simple button -->
+<button type="submit" id="standard" class="default">game.join()</button>
+
+<!--Quiz Correct button-->
+<button type="submit" id="correct" class="quiz-button-correct btn">
+    <span class="button-section">
+        <span class="fraga" id="#a">A</span>
+        <span class="overlay" id="lottieOverlay">
+        <dotlottie-wc id="myLottie" src="https://lottie.host/3331ca96-d22f-48ac-9314-ba3d6c4afaee/rMHi9NnORl.lottie" speed="1.5" mode="forward" loop autoplay></dotlottie-wc>
+        </span>
+        <span class="namn" id="#namn">Correct</span>
+        <span class="ikon icon" id="#ikon"><img src="/assets/images/img/right.svg" alt="Correct icon"> </span>
+    </span>
+</button>
+
+<!--Default button-->
+<button type="submit" id="default" class="quiz-button-default">
+        <span class="button-section">
+        <span class="namn">Default</span>
+    </span>
+</button>
+
+<!--Quiz Default button-->
+<button type="submit" id="default2" class="quiz-button-default">
+        <span class="button-section">
+        <span class="fraga" >A</span>
+        <span class="namn">Default</span>
+        <span class="ikon icon inactiv">
+            <img src="/assets/images/img/right.svg" alt="Correct icon">
+        </span>
+    </span>
+</button>
+
+
+
+<!--Quiz incorrect button-->
+<button type="submit" id="fel" class="quiz-button-fel btn">
+    <span class="button-section">
+        <span class="fraga" id="#b">B</span>
+        <span class="namn" id="#namn2">Name</span>
+        <span class="ikon icon active" id="#ikon2"><img src="/assets/images/img/fel.svg" alt="Correct icon"> </span>
+    </span>
+</button>
+
+</main>
+
+<script src="students.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
